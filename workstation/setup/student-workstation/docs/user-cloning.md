@@ -32,7 +32,7 @@ In case there are no change required to the Template use progress to  [step 4](#
 
 ## Step 1: Prepare a Template User
 
-Log in via RDP as the user you want to use as the baseline.
+Log in via RDP as the user you want to use as the baseline. In this guide user 'workshop-skeleton' is used for this.
 
 Ensure the following are finalized:
 
@@ -57,7 +57,7 @@ Copy only safe, reusable configuration files from the template user.
 ```bash
 sudo rsync -a \
   --exclude={.cache,.ssh,.pcsc*,.dbus,.gvfs,Downloads,Videos} \
-  /home/demouser-01/ \
+  /home/workshop-skeleton/ \
   /etc/skel/
 ```
 
@@ -109,7 +109,7 @@ Result:
 ## Step 4: Create User Accounts
 
 Below script allows to create multiple users.<br>
-Usernames will be generated in a prefix-number pattern (i.e. user-1).<br>
+Usernames will be generated in a prefix-number pattern (i.e. user01).<br>
 By setting the following variables the name and number of users can be customized.<br>
 A default password is also configurable.
 
