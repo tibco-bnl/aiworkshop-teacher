@@ -98,12 +98,12 @@ Default create behavior:
 4. Go to **Settings** -> **Inbound security rules**.
 5. Filter for rule `WorkshopParticipants`.
 6. Edit the rule and update the **Source** field with participant IP addresses.
-7. For multiple IPs, enter them as a comma-separated list.
+7. For multiple IPs (ending with /32), enter them as a comma-separated list.
 8. Save the rule.
 
 Example source value:
 
-`145.22.10.11,145.22.10.12,145.22.10.13`
+`145.22.10.11/32,145.22.10.12/32,145.22.10.13/32`
 
 ---
 
