@@ -1,0 +1,21 @@
+product_id,chip_model,description,price,stock_quantity
+1,PROC-X100,Quad-Core General Purpose CPU,180.00,5500
+2,PROC-X200,8-Core High-Performance CPU,350.50,3200
+3,PROC-Z900-AI,16-Core AI Acceleration Processor,950.00,1500
+4,GPU-V1,Entry-Level Graphics Processing Unit,210.00,4100
+5,GPU-V5-RT,High-End Ray-Tracing GPU,780.75,1800
+6,MEM-DDR5-8GB,8GB DDR5 RAM Module,45.00,12000
+7,MEM-DDR5-16GB,16GB DDR5 RAM Module,85.50,9500
+8,NET-ETH-1G,1Gbps Ethernet Controller Chip,15.25,25000
+9,NET-ETH-10G,10Gbps Ethernet Controller Chip,65.00,8000
+10,SND-HD-71,7.1 Channel HD Audio Codec,12.50,18000
+11,CTRL-USB4,USB 4.0 Controller Hub,22.80,11500
+12,CTRL-SATA3,SATA III 6Gbps Host Controller,9.75,30000
+13,FPGA-L100,Low-Power Field-Programmable Gate Array,110.00,2800
+14,FPGA-H500,High-Density Field-Programmable Gate Array,450.25,950
+15,TPM-20,Trusted Platform Module 2.0 Security Chip,8.50,50000
+16,MCU-ARM-CORTEX-M4,ARM Cortex-M4 Microcontroller,7.20,45000
+17,DSP-A1,Audio Digital Signal Processor,35.80,7800
+18,NPU-T1,Tensor Neural Processing Unit,620.00,2100
+19,PMIC-12V,Power Management IC for 12V Rails,5.50,60000
+20,BIOS-UEFI-F1,16MB UEFI BIOS Flash Chip,4.10,85000

@@ -1,0 +1,15 @@
+table create customers customer_id long
+column create customers company_name string contact_email string contact_phone string billing_address string shipping_address string created_at datetime
+
+table create products product_id long
+column create products chip_model string description string price double stock_quantity long created_at datetime
+
+table create orders order_id long
+column create orders customer_id long order_date string total_amount double status string created_at datetime
+
+table create order_items order_item_id long
+column create order_items order_id long product_id long quantity long unit_price double
+
+index create orders idx_orders_customer_id customer_id
+index create order_items idx_order_items_order_id order_id
+index create order_items idx_order_items_product_id product_id
